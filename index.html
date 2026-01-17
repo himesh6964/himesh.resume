@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Himesh Das | Professional Resume</title>
+  <style>
+    :root {
+      --primary: #0f4c81;
+      --accent: #1fa2ff;
+      --bg: #f4f7fb;
+      --card: #ffffff;
+      --text: #1f2937;
+      --muted: #6b7280;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: "Inter", "Segoe UI", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      overflow-x: hidden;
+    }
+
+    /* ===== PROFESSIONAL HERO ===== */
+    header {
+      background: #ffffff;
+      padding: 4rem 1.5rem 5rem;
+      border-bottom: 1px solid #e5e7eb;
+    }
+
+    .hero-clean {
+      max-width: 1000px;
+      margin: auto;
+      text-align: center;
+      animation: heroFade 1.2s ease forwards;
+    }
+
+    .hero-clean h1 {
+      font-size: 2.8rem;
+      margin-bottom: 0.4rem;
+      letter-spacing: 0.5px;
+    }
+
+    .hero-clean .role {
+      font-size: 1.2rem;
+      color: var(--primary);
+      font-weight: 600;
+    }
+
+    .divider {
+      width: 80px;
+      height: 4px;
+      background: linear-gradient(to right, var(--primary), var(--accent));
+      margin: 1.4rem auto;
+      border-radius: 2px;
+      animation: dividerGrow 1s ease forwards;
+    }
+
+    .hero-clean .summary {
+      max-width: 600px;
+      margin: auto;
+      font-size: 1.05rem;
+      color: var(--muted);
+      line-height: 1.8;
+      animation: textUp 1.2s ease forwards;
+    }
+
+    .cta {
+      margin-top: 2rem;
+      display: flex;
+      justify-content: center;
+      gap: 1rem;
+      animation: textUp 1.4s ease forwards;
+    }
+
+    .btn {
+      padding: 0.7rem 1.6rem;
+      border-radius: 6px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .btn.primary {
+      background: var(--primary);
+      color: #fff;
+      box-shadow: 0 8px 20px rgba(15,76,129,0.25);
+    }
+
+    .btn.outline {
+      border: 2px solid var(--primary);
+      color: var(--primary);
+      background: transparent;
+    }
+
+    .btn:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 12px 30px rgba(0,0,0,0.15);
+    }
+
+    /* ===== CONTENT ===== */
+    main {
+      max-width: 1000px;
+      margin: auto;
+      padding: 4rem 1.2rem;
+    }
+
+    section {
+      background: var(--card);
+      padding: 2.4rem;
+      margin-bottom: 2.5rem;
+      border-radius: 16px;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+      opacity: 0;
+      transform: translateY(50px);
+      animation: reveal 1s ease forwards;
+    }
+
+    section:nth-child(1) { animation-delay: 0.2s; }
+    section:nth-child(2) { animation-delay: 0.4s; }
+    section:nth-child(3) { animation-delay: 0.6s; }
+    section:nth-child(4) { animation-delay: 0.8s; }
+    section:nth-child(5) { animation-delay: 1s; }
+    section:nth-child(6) { animation-delay: 1.2s; }
+
+    h2 {
+      margin-top: 0;
+      font-size: 1.6rem;
+      color: var(--primary);
+      border-left: 5px solid var(--accent);
+      padding-left: 0.7rem;
+      margin-bottom: 1.2rem;
+    }
+
+    p, li {
+      color: var(--muted);
+      font-size: 1.05rem;
+    }
+
+    /* ===== ANIMATIONS ===== */
+    @keyframes heroFade {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes dividerGrow {
+      from { width: 0; }
+      to { width: 80px; }
+    }
+
+    @keyframes textUp {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes reveal {
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @media (max-width: 600px) {
+      .hero-clean h1 { font-size: 2.2rem; }
+      .hero-clean .role { font-size: 1.05rem; }
+    }
+  </style>
+</head>
+<body>
+
+    <header>
+    <div class="hero-clean">
+      <h1>Himesh Das</h1>
+      <p class="role">Customer Support / BPO Fresher</p>
+      <div class="divider"></div>
+      <p class="summary">Professional, polite, and quick learner with strong communication skills and basic IT knowledge.</p>
+      <div class="cta">
+        <a href="#contact" class="btn primary">Contact Me</a>
+        <a href="#" class="btn outline">Download CV</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section>
+      <h2>Profile</h2>
+      <p>Enthusiastic fresher with strong communication skills and a professional attitude. Experienced in handling customer queries politely and working efficiently in team-oriented environments.</p>
+    </section>
+
+    <section>
+      <h2>Education</h2>
+      <p><strong>12th (Higher Secondary)</strong><br />Rameswarpur Union Adarsha Vidyalaya (H.S)</p>
+    </section>
+
+    <section>
+      <h2>Skills</h2>
+      <div class="skills">
+        <div class="skill">Excellent communication skills</div>
+        <div class="skill">Problem-solving ability</div>
+        <div class="skill">Fast typing & accuracy</div>
+        <div class="skill">Customer handling & listening</div>
+        <div class="skill">MS Word, Email, Internet</div>
+        <div class="skill">Work under pressure</div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Certificates</h2>
+      <ul><li>Diploma in Information Technology (DIT)</li></ul>
+    </section>
+
+    <section>
+      <h2>Languages</h2>
+      <ul><li>Hindi</li><li>English</li><li>Bengali</li></ul>
+    </section>
+
+    <section>
+      <h2>Contact</h2>
+      <div class="contact">
+        <div class="contact-card">📧 <a href="mailto:himesh6964@gmail.com">himesh6964@gmail.com</a></div>
+        <div class="contact-card">📞 <a href="tel:+917601836964">+91 76018 36964</a></div>
+        <div class="contact-card">📍 Hasnabad Lautala</div>
+      </div>
+    </section>
+  </main>
+
+  <footer>© 2026 Himesh Das | Professional Resume Website</footer>
+
+</body>
+</html>
